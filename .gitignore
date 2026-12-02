@@ -1,0 +1,8 @@
+compare
+csr
+spmm
+spmm_break
+vcsr-spmm-upstream/
+*.o
+*.mtx
+results/
